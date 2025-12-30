@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "date": "2025-01-15T20:00:00",
+    "venue": "Stade Mohammed V, Casablanca",
+    "teamA_id": 1,
+    "teamB_id": 2,
+    "scoreA": 2,
+    "scoreB": 1,
+    "status": "terminé",
+    "group": "A"
+  },
+  {
+    "id": 2,
+    "date": "2025-01-16T17:00:00",
+    "venue": "Stade de Tanger",
+    "teamA_id": 3,
+    "teamB_id": 4,
+    "scoreA": 1,
+    "scoreB": 1,
+    "status": "terminé",
+    "group": "B"
+  },
+  {
+    "id": 3,
+    "date": "2025-01-17T20:00:00",
+    "venue": "Stade Adrar, Agadir",
+    "teamA_id": 5,
+    "teamB_id": 6,
+    "scoreA": 3,
+    "scoreB": 0,
+    "status": "terminé",
+    "group": "C"
+  },
+  {
+    "id": 4,
+    "date": "2025-01-18T17:00:00",
+    "venue": "Stade de Marrakech",
+    "teamA_id": 7,
+    "teamB_id": 8,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "D"
+  },
+  {
+    "id": 5,
+    "date": "2025-01-20T20:00:00",
+    "venue": "Stade Mohammed V, Casablanca",
+    "teamA_id": 1,
+    "teamB_id": 3,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Huitièmes"
+  },
+  {
+    "id": 6,
+    "date": "2025-01-21T17:00:00",
+    "venue": "Stade de Tanger",
+    "teamA_id": 2,
+    "teamB_id": 4,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Huitièmes"
+  },
+  {
+    "id": 7,
+    "date": "2025-01-22T20:00:00",
+    "venue": "Stade Adrar, Agadir",
+    "teamA_id": 5,
+    "teamB_id": 7,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Quarts"
+  },
+  {
+    "id": 8,
+    "date": "2025-01-23T17:00:00",
+    "venue": "Stade de Marrakech",
+    "teamA_id": 6,
+    "teamB_id": 8,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Quarts"
+  },
+  {
+    "id": 9,
+    "date": "2025-01-25T20:00:00",
+    "venue": "Stade Mohammed V, Casablanca",
+    "teamA_id": null,
+    "teamB_id": null,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Demi-finales"
+  },
+  {
+    "id": 10,
+    "date": "2025-01-26T20:00:00",
+    "venue": "Stade de Tanger",
+    "teamA_id": null,
+    "teamB_id": null,
+    "scoreA": null,
+    "scoreB": null,
+    "status": "à venir",
+    "group": "Demi-finales"
+  }
+]

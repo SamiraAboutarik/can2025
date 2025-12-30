@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Maroc",
+    "flagUrl": "https://flagcdn.com/w320/ma.png",
+    "coach": "Walid Regragui",
+    "ranking": 13,
+    "group": "A",
+    "description": "Champion d'Afrique 2024, équipe en progression constante"
+  },
+  {
+    "id": 2,
+    "name": "Côte d'Ivoire",
+    "flagUrl": "https://flagcdn.com/w320/ci.png",
+    "coach": "Jean-Louis Gasset",
+    "ranking": 23,
+    "group": "A",
+    "description": "Double champion d'Afrique (1992, 2015)"
+  },
+  {
+    "id": 3,
+    "name": "Sénégal",
+    "flagUrl": "https://flagcdn.com/w320/sn.png",
+    "coach": "Aliou Cissé",
+    "ranking": 17,
+    "group": "B",
+    "description": "Champion d'Afrique 2021, finaliste 2024"
+  },
+  {
+    "id": 4,
+    "name": "Égypte",
+    "flagUrl": "https://flagcdn.com/w320/eg.png",
+    "coach": "Rui Vitória",
+    "ranking": 36,
+    "group": "B",
+    "description": "Recordman de titres CAN (7 titres)"
+  },
+  {
+    "id": 5,
+    "name": "Nigéria",
+    "flagUrl": "https://flagcdn.com/w320/ng.png",
+    "coach": "José Peseiro",
+    "ranking": 28,
+    "group": "C",
+    "description": "Triple champion d'Afrique (1980, 1994, 2013)"
+  },
+  {
+    "id": 6,
+    "name": "Cameroun",
+    "flagUrl": "https://flagcdn.com/w320/cm.png",
+    "coach": "Rigobert Song",
+    "ranking": 43,
+    "group": "C",
+    "description": "Cinq fois champion d'Afrique"
+  },
+  {
+    "id": 7,
+    "name": "Ghana",
+    "flagUrl": "https://flagcdn.com/w320/gh.png",
+    "coach": "Chris Hughton",
+    "ranking": 58,
+    "group": "D",
+    "description": "Quatre fois champion d'Afrique"
+  },
+  {
+    "id": 8,
+    "name": "Algérie",
+    "flagUrl": "https://flagcdn.com/w320/dz.png",
+    "coach": "Djamel Belmadi",
+    "ranking": 33,
+    "group": "D",
+    "description": "Champion d'Afrique 2019, 2022"
+  }
+]

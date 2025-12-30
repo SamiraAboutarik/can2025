@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "team_id": 1,
+    "name": "Achraf Hakimi",
+    "position": "Défenseur",
+    "number": 2,
+    "goals": 8,
+    "assists": 12,
+    "age": 25,
+    "club": "Paris Saint-Germain",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/FFD700?text=Hakimi"
+  },
+  {
+    "id": 2,
+    "team_id": 1,
+    "name": "Hakim Ziyech",
+    "position": "Milieu",
+    "number": 7,
+    "goals": 22,
+    "assists": 31,
+    "age": 30,
+    "club": "Galatasaray",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/FFD700?text=Ziyech"
+  },
+  {
+    "id": 3,
+    "team_id": 1,
+    "name": "Youssef En-Nesyri",
+    "position": "Attaquant",
+    "number": 9,
+    "goals": 18,
+    "assists": 7,
+    "age": 26,
+    "club": "Séville FC",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/FFD700?text=En-Nesyri"
+  },
+  {
+    "id": 4,
+    "team_id": 2,
+    "name": "Wilfried Zaha",
+    "position": "Attaquant",
+    "number": 11,
+    "goals": 15,
+    "assists": 8,
+    "age": 31,
+    "club": "Galatasaray",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/006233?text=Zaha"
+  },
+  {
+    "id": 5,
+    "team_id": 2,
+    "name": "Franck Kessié",
+    "position": "Milieu",
+    "number": 8,
+    "goals": 9,
+    "assists": 6,
+    "age": 27,
+    "club": "Al-Ahli",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/006233?text=Kessié"
+  },
+  {
+    "id": 6,
+    "team_id": 3,
+    "name": "Sadio Mané",
+    "position": "Attaquant",
+    "number": 10,
+    "goals": 38,
+    "assists": 22,
+    "age": 31,
+    "club": "Al-Nassr",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/FFD700?text=Mané"
+  },
+  {
+    "id": 7,
+    "team_id": 3,
+    "name": "Kalidou Koulibaly",
+    "position": "Défenseur",
+    "number": 3,
+    "goals": 1,
+    "assists": 3,
+    "age": 32,
+    "club": "Al-Hilal",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/FFD700?text=Koulibaly"
+  },
+  {
+    "id": 8,
+    "team_id": 4,
+    "name": "Mohamed Salah",
+    "position": "Attaquant",
+    "number": 10,
+    "goals": 53,
+    "assists": 29,
+    "age": 31,
+    "club": "Liverpool",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/C1272D?text=Salah"
+  },
+  {
+    "id": 9,
+    "team_id": 5,
+    "name": "Victor Osimhen",
+    "position": "Attaquant",
+    "number": 9,
+    "goals": 20,
+    "assists": 8,
+    "age": 25,
+    "club": "Napoli",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/006233?text=Osimhen"
+  },
+  {
+    "id": 10,
+    "team_id": 6,
+    "name": "Vincent Aboubakar",
+    "position": "Attaquant",
+    "number": 10,
+    "goals": 35,
+    "assists": 12,
+    "age": 32,
+    "club": "Beşiktaş",
+    "photoUrl": "https://via.placeholder.com/150x200/1a1a1a/C1272D?text=Aboubakar"
+  }
+]
